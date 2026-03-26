@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
+
+# SQLite 로컬 DB (배포 환경에서는 Supabase 사용)
+*.db
+*.db-journal
+dev.db
